@@ -11,6 +11,7 @@ alwaysApply: true
 |------|------|
 | `docs/BRIEF.md` | The brief: concept, ethics, how the work behaves, infrastructure decisions |
 | `docs/POWER.md`, `docs/MATERIALS.md`, `docs/SCANNING.md` | Light and power, print materials, scan method |
+| `docs/open-decisions.md` | Register of decisions still open; resolved ones move to the brief and its Decisions log |
 | `docs/BIBLIOGRAPHY.md` | Generated from Zotero; never edit by hand |
 
 Add another `docs/*.md` only if it is a decision record or an ops contract the code cannot own. Default: do not add a new doc.
