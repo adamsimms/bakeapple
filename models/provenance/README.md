@@ -6,4 +6,4 @@ This is the public ancestor file. Method: [`docs/SCANNING.md`](../../docs/SCANNI
 
 `records/` holds the run records from that pipeline: `reports/` has one JSON per step of [`tools/metashape/`](../../tools/metashape/) (alignment, reprojection error, coverage, scale check, mesh comparison), the source of the figures in `SCANNING.md`; `icp/` has the registration transforms that merge the upright and inverted remounts. Paths inside are relative to `BERRY_ROOT`.
 
-The Metashape project, TIFFs and raw frames are not in this repo. They live in the project's off-site media storage, `30 STUDIO/32 PROJECTS/BAKEAPPLE/04-ARTWORK/PROVENANCE-SCAN/`; scripts read a local working copy through `BERRY_ROOT` (see [`tools/metashape/README.md`](../../tools/metashape/README.md)).
+The Metashape project, TIFFs and raw frames are not in this repo. They live in the project's off-site media storage, `30 STUDIO/32 PROJECTS/BAKEAPPLE/3D/MODELS/PROVENANCE-SCAN/` (the raw frames are in `PHOTOGRAPHS/RAW/PROVENANCE-SCAN/`); scripts read a local working copy through `BERRY_ROOT` (see [`tools/metashape/README.md`](../../tools/metashape/README.md)).
