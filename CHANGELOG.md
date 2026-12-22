@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-21
+
+- Project media folder moved to the standard studio layout (`PHOTOGRAPHS`, `3D`, `RESEARCH`) in place of the numbered stages `01-REFERENCES` to `04-ARTWORK`. Each scan shoot keeps its own RAW folder, named like the folder in `3D/MODELS/` that processes it. The Blender look-dev scripts, `AGENTS.md`, `docs/SCANNING.md`, `.env.example` and the scan READMEs use the new paths.
+
 ## 2026-11-09
 
 - Application material moved to the private studio repo: `docs/residencies/` removed (Eastern Edge and The Rooms packets), residency and funding issues transferred.
